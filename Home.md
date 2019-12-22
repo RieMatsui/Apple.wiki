@@ -1,1 +1,1 @@
-Welcome to the Apple wiki!
+ここではhtml の基本の学んだ内容を記載します。
