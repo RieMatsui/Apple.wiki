@@ -1,6 +1,7 @@
 # 要素
 
-Progate HTML & CSS 学習コース 初級編 1〜5くらいまでの内容の補足<br>
+Progate HTML & CSS 学習コース 初級編 1〜5くらいまでの内容の授業の補足<br>
+
 [1. HTMLに触れてみよう！](https://prog-8.com/html/study/1/1#/0)<br>
 [2.見出しをつける](https://prog-8.com/html/study/1/2#/4)<br>
 [3.リンク](https://prog-8.com/html/study/1/3#/8)<br>
