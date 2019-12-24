@@ -1,3 +1,11 @@
+# HTML & CSS 学習コース 初級編
+ここではProgateのHTML & CSS 学習コース 初級編の内容の補足を記載します。
+
+[6.文字の色](https://prog-8.com/html/study/1/6#/15)<br>
+[7.文字の大きさと種類](https://prog-8.com/html/study/1/7#/19)<br>
+[8.高さと幅と背景の色](https://prog-8.com/html/study/1/8#/23)<br>
+[9.タグに名前をつける](https://prog-8.com/html/study/1/9#/25)<br>
+
 # CSSとは
 
 Cascading Style Sheetsの略です<br>
@@ -17,4 +25,5 @@ CSSのプロパティの末尾にはコロン（:）、行末には セミコロ
 ## cssでのコメントの書き方
 HTMLと同じく、CSSファイルにもコメントを記述することができます。<br>
 CSSの場合は/* */で囲んだ行がコメントになります。<br>
+
 
